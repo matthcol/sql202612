@@ -73,3 +73,14 @@ services:
     volumes:
       - ./sql-init-oracle:/docker-entrypoint-initdb.d/setup
       - ./scripts:/scripts
+
+  pgadmin:
+    image: dpage/pgadmin4:9.18
+    restart: unless-stopped
+    ports:
+      - 8080:80
+    environment:
+      PGADMIN_DEFAULT_EMAIL: admin@example.org
+      PGADMIN_DEFAULT_PASSWORD: password1234
+    volumes:
+      - ./scripts:/var/lib/pgadmin/storage
