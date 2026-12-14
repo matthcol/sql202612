@@ -1,0 +1,75 @@
+services:
+
+  postgres:
+    image: postgres:19
+    restart: unless-stopped
+    ports:
+      - 5432:5432
+    environment:
+      POSTGRES_PASSWORD: password1234
+      TZ: ${DB_TZ:-Europe/Paris}
+      PGTZ: ${DB_TZ:-Europe/Paris}
+    volumes:
+      - ./sql-init-postgres:/docker-entrypoint-initdb.d
+      - ./scripts:/scripts
+
+
+  mariadb:
+    image: mariadb:13.1
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: password1234
+      MYSQL_DATABASE: dbmovie
+      TZ: ${DB_TZ:-Europe/Paris}
+    ports:
+      - 3306:3306
+    volumes:
+      - ./sql-init-maria-mysql:/docker-entrypoint-initdb.d
+      - ./scripts:/scripts
+
+  mysql:
+    image: mysql:9.7
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: password1234
+      MYSQL_DATABASE: dbmovie
+      TZ: ${DB_TZ:-Europe/Paris}
+    ports:
+      - 3307:3306
+    volumes:
+      - ./sql-init-maria-mysql:/docker-entrypoint-initdb.d
+      - ./scripts:/scripts
+
+  mssql:
+    image: mcr.microsoft.com/mssql/server:2025-latest
+    restart: unless-stopped
+    environment:
+      ACCEPT_EULA: ${DB_ACCEPT_LICENSE:-Y}
+      MSSQL_PID: ${DB_EDITION:-Developer}
+      MSSQL_SA_PASSWORD: ${DB_ROOT_PASSWORD:-P@ssw0rd}
+      TZ: ${DB_TZ:-Europe/Paris}
+    volumes:
+      - ./sql-init-mssql:/docker-entrypoint-initdb.d
+      - ./scripts:/scripts
+    ports:
+      - 1433:1433
+
+
+  oracle:
+    # Image "free" (gratuite) : PDB et SID sont imposés par Oracle (FREEPDB1 / FREE),
+    # ORACLE_PDB/ORACLE_SID/INIT_SGA_SIZE/... n'ont pas d'effet sur cette édition.
+    # Tag par defaut = build "26ai" ; mettre ORACLE_TAG=23.5.0.0 par ex. pour une "23ai".
+    image: container-registry.oracle.com/database/free:${ORACLE_TAG:-23.26.0.0}
+    container_name: oracle-free
+    hostname: oracle-free
+    restart: unless-stopped
+    ports:
+      - "1521:1521"
+    environment:
+      ORACLE_PWD: password1234
+      ORACLE_CHARACTERSET: AL32UTF8
+      NLS_LANG: .AL32UTF8
+      TZ: ${DB_TZ:-Europe/Paris}
+    volumes:
+      - ./sql-init-oracle:/docker-entrypoint-initdb.d/setup
+      - ./scripts:/scripts
