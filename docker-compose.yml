@@ -41,7 +41,7 @@ services:
       - ./scripts:/scripts
 
   mssql:
-    image: mcr.microsoft.com/mssql/server:2025-latest
+    image: mcr.microsoft.com/mssql/server:2022-latest
     restart: unless-stopped
     environment:
       ACCEPT_EULA: ${DB_ACCEPT_LICENSE:-Y}
@@ -49,17 +49,35 @@ services:
       MSSQL_SA_PASSWORD: ${DB_ROOT_PASSWORD:-P@ssw0rd}
       TZ: ${DB_TZ:-Europe/Paris}
     volumes:
-      - ./sql-init-mssql:/docker-entrypoint-initdb.d
       - ./scripts:/scripts
     ports:
       - 1433:1433
+    healthcheck:
+      test: ["CMD-SHELL", "/opt/mssql-tools18/bin/sqlcmd -S localhost -U sa -P \"$$MSSQL_SA_PASSWORD\" -C -Q 'SELECT 1' -b || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+
+  mssql-init:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    restart: "no"
+    depends_on:
+      mssql:
+        condition: service_healthy
+    entrypoint: ["/bin/bash", "/init.sh"]
+    environment:
+      MSSQL_SA_PASSWORD: ${DB_ROOT_PASSWORD:-P@ssw0rd}
+    volumes:
+      - ./sql-init-mssql-startup/init.sh:/init.sh
+      - ./sql-init-mssql:/scripts-sql
 
 
   oracle:
     # Image "free" (gratuite) : PDB et SID sont imposés par Oracle (FREEPDB1 / FREE),
     # ORACLE_PDB/ORACLE_SID/INIT_SGA_SIZE/... n'ont pas d'effet sur cette édition.
     # Tag par defaut = build "26ai" ; mettre ORACLE_TAG=23.5.0.0 par ex. pour une "23ai".
-    image: container-registry.oracle.com/database/free:${ORACLE_TAG:-23.26.0.0}
+    image: container-registry.oracle.com/database/free:23.26.0.0
     container_name: oracle-free
     hostname: oracle-free
     restart: unless-stopped
@@ -71,7 +89,8 @@ services:
       NLS_LANG: .AL32UTF8
       TZ: ${DB_TZ:-Europe/Paris}
     volumes:
-      - ./sql-init-oracle:/docker-entrypoint-initdb.d/setup
+      - ./sql-init-oracle:/opt/oracle/scripts/sql
+      - ./sql-init-oracle-startup:/opt/oracle/scripts/startup
       - ./scripts:/scripts
 
   pgadmin:
