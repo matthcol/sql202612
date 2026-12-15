@@ -23,7 +23,7 @@ create table movie (
 create table play(
 	movie_id integer not null,
 	actor_id integer not null,
-	role varchar(100),
+	`character` varchar(100),
 	constraint pk_play primary key(movie_id, actor_id)
 );
 

@@ -1,4 +1,4 @@
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (5257,1230,'Lt. Harry Mallory'),
 (5257,85652,'Mrs. Jim Wellington'),
 (5257,279100,'Jim Wellington'),
@@ -999,7 +999,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (18949,665874,'Billy Gladstone'),
 (18949,709491,'Mary Ward'),
 (18949,721989,'Alice Anderson');
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (18949,822820,'John Dixon'),
 (18972,78,'Horse Race Spectator'),
 (18972,98376,'Lord Justice O''Brien'),
@@ -2000,7 +2000,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (23899,639495,'Student on Tennis Court'),
 (23899,671738,'Ladislaus Petrowski'),
 (23899,689447,'Waiter');
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (23899,694090,'Phil Sargent'),
 (23899,698985,'Campfire Boy Leader'),
 (23899,715637,'''Wes'' Westerman'),
@@ -3001,7 +3001,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (29044,285754,'Hank'),
 (29044,330265,'Harvey Castle'),
 (29044,394477,'Kelly');
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (29044,424325,'Peggy'),
 (29044,515989,'Spike Regan'),
 (29044,520380,'Man with Irwin at Bar'),
@@ -4002,7 +4002,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (33808,199268,'Felice'),
 (33808,267808,'Telephone Operator'),
 (33808,336298,'Louis Napoleon, Mirbeau Servant');
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (33808,352475,'Mirbeau Supporter'),
 (33808,382730,'Judge William Harding'),
 (33808,391612,'Mayor of New Orleans'),
@@ -5003,7 +5003,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (36342,2025,'Herbie Hawkins'),
 (36342,45784,'Station Master'),
 (36342,60854,'Undetermined Role');
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (36342,60876,'Roger Newton'),
 (36342,67146,'Santa Rosa Teenager'),
 (36342,109877,'Mrs. Phillips'),
@@ -6004,7 +6004,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (40946,762557,'Dr. van Arken'),
 (40946,779891,'Sailor'),
 (40946,801123,'Second Officer');
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (40946,818724,'Seaman'),
 (40946,859937,'Hekkim--Cabin Boy'),
 (40946,876252,'Native'),
@@ -7005,7 +7005,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (48593,112062,'Seaman'),
 (48593,114127,'Seaman'),
 (48593,168105,'Chilean Reporter');
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (48593,172909,'Hotel Manager'),
 (48593,187220,'Minor Role'),
 (48593,202501,'Cadet Walter Stemme'),
@@ -8006,7 +8006,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (51198,445868,'Capt. Jock Clark'),
 (51198,482153,'Nurse'),
 (51198,511094,'Tourist');
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (51198,522926,'Adm. Moffett'),
 (51198,523230,'Wead''s Baby - ''Commodore'''),
 (51198,529036,'Officer in Brawl'),
@@ -9007,7 +9007,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (54127,334040,'Ole'),
 (54127,341526,'Salvation Army Leader'),
 (54127,352368,'Fight Spectator');
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (54127,364441,'Queen Lil'),
 (54127,365039,'Barfly'),
 (54127,375884,'Dance Hall Girl'),
@@ -10008,7 +10008,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (57076,939705,'Gypsy'),
 (57076,950109,'Writer of ''From Russia with Love'' on Photo'),
 (57076,972507,'Chess Tournament Spectator');
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (57076,1074263,'SPECTRE Helicopter Pilot'),
 (57076,1355486,'Fake James Bond'),
 (57076,1408384,'Turkish Policeman'),
@@ -11009,7 +11009,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (60414,4234231,'Secretary'),
 (60748,537,'Max Sand'),
 (60748,756,'Brunette Saloon Girl');
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (60748,1417,'Jonas Cord'),
 (60748,1445,'Jesse Coe'),
 (60748,1500,'Tom Fitch'),
@@ -12010,7 +12010,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (64782,403241,'Miner'),
 (64782,420986,'Joe Mooney'),
 (64782,421772,'Hennessey');
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (64782,425636,'Miner'),
 (64782,458274,'Miner'),
 (64782,479023,'Miner'),
@@ -13011,7 +13011,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (66999,310542,'Helicopter Pilot'),
 (66999,319100,'Homosexual'),
 (66999,345340,'Bressler');
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (66999,353628,'Minor Role'),
 (66999,355005,'Newsman'),
 (66999,361284,'Bus Kid'),
@@ -14012,7 +14012,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (70801,2823859,NULL),
 (70801,2972895,NULL),
 (70801,3114260,NULL);
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (70825,78,'Lane'),
 (70825,268,'Mrs. Lowe'),
 (70825,1544,'The Pinkerton Man'),
@@ -15013,7 +15013,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (74279,180108,'Man in Blue Car'),
 (74279,236973,'Reporter at Finish Line'),
 (74279,278228,'Helicopter Pilot');
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (74279,312300,'Dr. Magritte'),
 (74279,322787,'Arresting Officer'),
 (74279,331956,'Terry McMillan'),
@@ -16014,7 +16014,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (76580,156446,NULL),
 (76580,271792,NULL),
 (76580,389883,NULL);
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (76580,401204,'Ricky'),
 (76580,465493,'Fatso'),
 (76580,482580,'Kung-Fu Hitman'),
@@ -17015,7 +17015,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (79302,522604,'Thomas'),
 (79302,528292,'Little Girl'),
 (79302,533854,'Waiter');
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (79302,585350,'Andrew'),
 (79302,750013,'Wise Guy in Class'),
 (79302,757854,'Judy'),
@@ -18016,7 +18016,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (81398,75281,'Musician #1'),
 (81398,76976,'Arresting Deputy #2'),
 (81398,86219,'State Attorney Bronson');
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (81398,95114,'Guido'),
 (81398,107740,'Heckler - Fox Fight'),
 (81398,138368,'Ring Announcer - First Robinson Fight'),
@@ -19017,7 +19017,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (84750,479951,'Oswald'),
 (84750,493271,'Humphrey'),
 (84750,509226,'Sir Bertilak');
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (84750,533651,'3rd Recruit'),
 (84750,604975,'2nd Recruit'),
 (84750,641509,'Sir Gawain'),
@@ -20018,7 +20018,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (86998,5375,'Extra in First Scene'),
 (86998,52991,'Dancer'),
 (86998,111325,'Judge');
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (86998,113675,'Sophie Cunningham'),
 (86998,146141,'Producer #1'),
 (86998,150400,'Turbo'),
@@ -21019,7 +21019,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (89880,1254777,'Radio Operator'),
 (89880,2120639,'Lifer'),
 (89893,216,'Kalidor');
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (89893,557,'Red Sonja'),
 (89893,922,'Queen Gedren'),
 (89893,13302,'Varna'),
@@ -22020,7 +22020,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (91993,361310,'Girl'),
 (91993,365272,'Tom the technician'),
 (91993,390107,'Hideo Takamini');
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (91993,469353,'Boy on Rooftop'),
 (91993,570285,'Rudy''s Mother'),
 (91993,642368,'Launch Director'),
@@ -23021,7 +23021,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (94747,561460,'Medical Examiner'),
 (94747,570263,'Brewster'),
 (94747,571599,'Southern Doctor');
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (94747,593165,'Prince'),
 (94747,619382,'Kim'),
 (94747,644214,'Southern Nurse'),
@@ -24022,7 +24022,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (97202,7860753,'Frank''s Killer'),
 (97328,111,'Adam'),
 (97328,125,'Jessie');
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (97328,163,'Vito'),
 (97328,703,'Jimmy Chiu'),
 (97328,48944,'Court Detective'),
@@ -25023,7 +25023,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (99685,514053,'Paul #3'),
 (99685,515716,'Fellas Chauffer'),
 (99685,517752,'Henry''s 70''s Crew');
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (99685,518619,'Frenchy''s Wife'),
 (99685,522797,'Morris Kessler'),
 (99685,523372,'Hijacked Driver'),
@@ -26024,7 +26024,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (101020,939034,'Magician Henchman'),
 (101020,996565,'Mr. Le Bond'),
 (101020,1060589,'Young James - Young Jim');
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (101020,1079744,'Chow''s Henchman'),
 (101020,1362870,'Red Bean Pudding - Joe'),
 (101020,1900081,'Young Red Bean - Young Cherie'),
@@ -27025,7 +27025,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (105112,148,'Jack Ryan'),
 (105112,168,'Robby'),
 (105112,271,'Cathy Ryan');
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (105112,293,'Sean Miller'),
 (105112,301,'Sally Ryan'),
 (105112,469,'Admiral Greer'),
@@ -28026,7 +28026,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (106977,724675,'Copeland''s Girlfriend'),
 (106977,726223,'Old Guard'),
 (106977,731546,'Trauma Doctor');
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (106977,732752,'Boy Patient'),
 (106977,736263,'Biggs'),
 (106977,738850,'Judge Bennett'),
@@ -29027,7 +29027,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (109444,798517,'Cartel Member'),
 (109444,816395,'Cartel Maid'),
 (109444,829620,'Greer''s Secretary');
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (109444,848716,'Emile Jacobs'),
 (109444,854427,'Hector'),
 (109444,861151,'DEA Surveillance Agent'),
@@ -30028,7 +30028,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (111503,209679,'Terrorist'),
 (111503,234565,'Harrier Pilot'),
 (111503,244630,'Dana Tasker');
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (111503,301546,'Lead Terrorist'),
 (111503,381416,'Faisil'),
 (111503,406560,'High Rise Terrorist'),
@@ -31029,7 +31029,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (114576,166067,'Pre-Game Announcer'),
 (114576,173646,'Secret Service #1'),
 (114576,198532,'Spota');
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (114576,216507,'Blair'),
 (114576,258743,'Scratch'),
 (114576,262495,'Baldwin'),
@@ -32030,7 +32030,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (117420,193982,'Officer O''Keefe'),
 (117420,204063,'Member of Fighters'' Entourage'),
 (117420,245847,'Member of Fighters'' Entourage');
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (117420,255148,'African Fighter'),
 (117420,314132,'Member of Fighters'' Entourage'),
 (117420,327397,'Innkeeper'),
@@ -33031,7 +33031,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (119013,288210,'Stavros'' Man'),
 (119013,293550,'Goldsmythe'),
 (119013,309903,'Bravo Two');
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (119013,320763,'Domestic'),
 (119013,332363,'Delta Five'),
 (119013,333305,'Mermaid'),
@@ -34032,7 +34032,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (120660,370361,'NSA Civilian Technician'),
 (120660,379200,'Carlos'),
 (120660,381416,'Lenny');
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (120660,392394,'Chris Holt'),
 (120660,402862,'Computer Programmer'),
 (120660,439425,'Aide #3'),
@@ -35033,7 +35033,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (128853,29837,'Starbucks Customer'),
 (128853,43855,'Thanksgiving Guest'),
 (128853,45937,'Charlie');
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (128853,76020,'Florist'),
 (128853,86798,'Shopper'),
 (128853,94679,'Party Guest'),
@@ -36034,7 +36034,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (149171,1851744,'Tanya'),
 (149171,2597224,'Melba'),
 (149171,2619434,'Danielle');
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (149171,3023687,'Jap Girl 1'),
 (149171,3023765,'Jap Girl 2'),
 (149171,3026755,'Bookstore Clerk'),
@@ -37035,7 +37035,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (176269,1321370,'Club Manager'),
 (176269,1617377,'Nightclub Patron'),
 (176269,1963155,'Waitress');
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (176269,8703133,'Soldier'),
 (178762,1230,'Barney Malone'),
 (178762,1935,'Shawn, the Smithy'),
@@ -38036,7 +38036,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (212985,872785,'News Reporter'),
 (212985,920408,'News Reporter'),
 (212985,921898,'News Reporter');
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (212985,930663,'Gang Banger with Shotgun'),
 (212985,949984,'News Reporter'),
 (212985,1273857,'Metro-Goer'),
@@ -39037,7 +39037,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (259711,521025,'L.E. Building Guard'),
 (259711,544611,'Clubgoer'),
 (259711,573432,'Patrick McMullen');
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (259711,587431,'Emma'),
 (259711,593273,'David''s Assistant'),
 (259711,613197,'Older Editor'),
@@ -40038,7 +40038,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (295721,1422472,'Client'),
 (295721,1422496,'Ninja'),
 (295721,1422794,'Silhouette Père Noèl');
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (295721,1423021,'Mère Noèl'),
 (296572,1132,'Aereon'),
 (296572,2902,'Scalp Taker'),
@@ -41039,7 +41039,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (335245,403652,'Lump Hudson'),
 (335245,430219,'Elron'),
 (335245,566279,'Deputy Sheriff');
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (335245,644172,'Rosalie Funthes'),
 (335245,740535,'Fernand Gudge'),
 (335245,791467,'Doughnut Woman'),
@@ -42040,7 +42040,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (362227,1904329,'Nun'),
 (362227,1940736,'Passenger'),
 (362227,2048484,'Foreign Traveler');
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (362227,2083139,'Airline passenger'),
 (362227,2139524,'Nathan''s Hot Dog Manager'),
 (362227,2173310,'Flight Attendant'),
@@ -43041,7 +43041,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (386588,1723094,'Maria'),
 (386588,1745736,'Mandy'),
 (386588,1778277,'Bar Patron');
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (386588,1783155,'Sous Chef'),
 (386588,1784332,'Bar Girl'),
 (386588,1784872,'Ron'),
@@ -44042,7 +44042,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (408345,1598,'Gary Mitchell'),
 (408345,79273,'Bill Cox'),
 (408345,161419,'Betty');
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (408345,182666,'Liam'),
 (408345,187764,'Bank Teller'),
 (408345,289126,'Group Singer'),
@@ -45043,7 +45043,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (448134,835016,'Pinbacker'),
 (448134,938950,'Trey'),
 (448134,1496158,'Icarus');
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (448134,2640903,'Child'),
 (448134,2640975,'Child'),
 (448134,3173569,'Crew, Icarus I'),
@@ -46044,7 +46044,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (468492,5526240,'Fumigation truck dyed-hir man'),
 (468492,5722585,'Woman from couple'),
 (468492,5895676,'Altar security');
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (468492,6771217,'4th Mat 1'),
 (468492,7950807,'Grandmother from bus'),
 (468492,8711441,'Man on blind date'),
@@ -47045,7 +47045,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (482571,1694028,'Warder'),
 (482571,1996260,'Piano player 1'),
 (482571,2183911,'Woman on Carriage Bus');
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (482571,2195817,'Jess'),
 (482571,2260983,'Dancer'),
 (482571,2263666,'Upscale London Boy'),
@@ -48046,7 +48046,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (814314,548475,'Funeral Guest'),
 (814314,586994,'George''s Doctor'),
 (814314,606924,'Susan');
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (814314,628434,'ER Security Guard'),
 (814314,636942,'Julie'),
 (814314,710632,'St. Matthew''s Volunteer'),
@@ -49047,7 +49047,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (959306,625099,'E-Ruption'),
 (959306,641244,'Thumper'),
 (959306,645178,'Tommy');
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (959306,675887,'Frank''s Henchman'),
 (959306,686731,'Male Customer'),
 (959306,754686,'Rockstar'),
@@ -50048,7 +50048,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (1028528,2388379,'Laquanda'),
 (1028528,2389076,'Bar Patron'),
 (1028528,2415494,'Babysitter Twin #2');
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (1028528,2415526,'Babysitter Twin #1'),
 (1028528,2428362,'Waitress at Guero''s'),
 (1028528,2474901,'Punky Bruiser'),
@@ -51049,7 +51049,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (1170358,1596668,'Burier of Witch-King'),
 (1170358,1675277,'Laketown Spy'),
 (1170358,1693223,'Percy');
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (1170358,1812656,'Bard'),
 (1170358,1836413,'Laketowner'),
 (1170358,1917422,'Hunter Orc'),
@@ -52050,7 +52050,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (1302006,838151,'John Francis'),
 (1302006,839642,'Silver Shop Owner'),
 (1302006,876592,'FBI Agent - 1960''s');
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (1302006,888456,'Dave Ferrie'),
 (1302006,898609,'Ed Partin'),
 (1302006,916842,'Bank Customer'),
@@ -53051,7 +53051,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (1345836,4460822,'Police Officer'),
 (1345836,4465654,'Mercenary'),
 (1345836,4466210,'Gotham City Police Officer');
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (1345836,4467795,'Fan at Football Game'),
 (1345836,4468284,'Thug'),
 (1345836,4489280,'Football Fan'),
@@ -54052,7 +54052,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (1438461,2874732,'Xu Beihong'),
 (1438461,2875495,'He Long'),
 (1438461,3085016,NULL);
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (1438461,3139059,NULL),
 (1438461,3211216,NULL),
 (1438461,3233235,NULL),
@@ -55053,7 +55053,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (1616195,836176,'Raymond Caffrey'),
 (1616195,859718,'Nixon Aide'),
 (1616195,915208,'Helen Gandy');
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (1616195,916507,'FBI Agent'),
 (1616195,921550,'Attorney General'),
 (1616195,1030742,'Senator'),
@@ -56054,7 +56054,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (1699513,3422245,'Deng Zhongxia'),
 (1699513,3437899,'Zhang Ruoming'),
 (1699513,3451062,'Kang Youwei');
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (1699513,3500166,'Rickshaw Man'),
 (1699513,3534598,'Laundry Lady'),
 (1699513,3550335,'Peng Yousheng'),
@@ -57055,7 +57055,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (1825784,242312,'Police Officer'),
 (1825784,242405,'Mary'),
 (1825784,283251,'Pole Fitness Instructor');
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (1825784,388819,'Victor'),
 (1825784,638338,'Delivery Guy'),
 (1825784,688919,'Ruth'),
@@ -58056,7 +58056,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (2040578,3004154,'Young Girls''s Father'),
 (2040578,3087311,'Supporting Artist'),
 (2040578,3151284,'Dana');
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (2040578,3167522,'Supporting Artist'),
 (2040578,3341070,'Supporting Artist'),
 (2040578,3358247,'Matilda''s Boyfriend'),
@@ -59057,7 +59057,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (2179136,2731235,'Marine LT Dever'),
 (2179136,2773075,'Marine Gate Guard #1'),
 (2179136,2878069,'Insurgent');
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (2179136,2937683,'Wynn''s Friend'),
 (2179136,2942686,'Father'),
 (2179136,2975622,'U.S. Marine'),
@@ -60058,7 +60058,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (2381941,3649055,'Green Fairy'),
 (2381941,3686380,'Liyuan''s Special Guest'),
 (2381941,3816748,'Liyuan''s Supermodel Guest');
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (2381941,4030055,'Football Coach'),
 (2381941,4067749,'Cafe Host Mark'),
 (2381941,4275920,'Chicago Football player'),
@@ -61059,7 +61059,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (3062096,7787367,'Juventus Fan'),
 (3062096,7874412,'Juventus fan'),
 (3062096,8533725,'Video Room Guard');
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (3062096,8533726,'Turkish Control Tower Agent'),
 (3062096,8533727,'Turkish WHO Agent'),
 (3062096,9544512,'WHO agent'),
@@ -62060,7 +62060,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (3513548,5752190,'Unnamed Swimmer'),
 (3513548,6299198,'Courtroom Observer'),
 (3513548,6508811,'Camera Man');
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (3513548,6669451,'News Reporter'),
 (3513548,7359429,'Party of the Century Guy'),
 (3513548,7383710,'FBI Camera Operator'),
@@ -63061,7 +63061,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (4154796,10534954,'Lila Barton'),
 (4154796,10645924,'Julian'),
 (4154796,10648145,'Drill Sergeant');
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (4154796,10652243,'Scott Lang'),
 (4154796,10652244,'Scott Lang'),
 (4154796,10655586,'Augie'),
@@ -64062,7 +64062,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (5360996,1507708,'Joseph'),
 (5360996,1616970,'Daniel'),
 (5360996,1913734,'Mary Magdalene');
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (5360996,2443797,'Magdala Community Leader'),
 (5360996,2481725,'Sarah'),
 (5360996,2507485,'Temple Priest'),
@@ -65063,7 +65063,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (6343314,2686947,'VIP Spectator'),
 (6343314,2772986,'Head Russian Official'),
 (6343314,2918684,'Obstetrics Nurse');
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (6343314,2925391,'Spectator'),
 (6343314,2970798,'VIP Spectator'),
 (6343314,3044622,'Ringside Boxing Judge'),
@@ -66064,7 +66064,7 @@ INSERT INTO play (movie_id, actor_id, role) VALUES
 (7286456,73121,'Wall Street Three'),
 (7286456,110686,'NCB Co-Anchor'),
 (7286456,127362,'Aftermath Police Officer');
-INSERT INTO play (movie_id, actor_id, role) VALUES 
+INSERT INTO play (movie_id, actor_id, character) VALUES 
 (7286456,130437,'Haha''s Stripper'),
 (7286456,131966,'Detective Garrity'),
 (7286456,132803,'Murray Franklin Band'),

@@ -41,7 +41,7 @@ services:
       - ./scripts:/scripts
 
   mssql:
-    image: mcr.microsoft.com/mssql/server:2022-latest
+    image: mcr.microsoft.com/mssql/server:2025-latest
     restart: unless-stopped
     environment:
       ACCEPT_EULA: ${DB_ACCEPT_LICENSE:-Y}
@@ -60,7 +60,7 @@ services:
       start_period: 30s
 
   mssql-init:
-    image: mcr.microsoft.com/mssql/server:2022-latest
+    image: mcr.microsoft.com/mssql/server:2025-latest
     restart: "no"
     depends_on:
       mssql:
@@ -71,7 +71,6 @@ services:
     volumes:
       - ./sql-init-mssql-startup/init.sh:/init.sh
       - ./sql-init-mssql:/scripts-sql
-
 
   oracle:
     # Image "free" (gratuite) : PDB et SID sont imposés par Oracle (FREEPDB1 / FREE),
