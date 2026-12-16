@@ -14,7 +14,8 @@ with person_selection as (
 			'Quentin Tarantino',
 			'Clint Eastwood',
 			'Steven Spielberg',
-			'Leonardo DiCaprio'
+			'Leonardo DiCaprio',
+			'Kevin Bacon'
 		)
 ), directed_movies as (
 	select 
