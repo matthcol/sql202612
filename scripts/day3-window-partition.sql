@@ -23,7 +23,7 @@ select
 	director_id,
 
 	-- fenetre globale
-	count(*) over() as nb_movie,
+	count(*) over() as nb_movie_1950s,
 	round(avg(duration) over (), 2) as avg_duration_1950s,
 	rank() over (
 		order by duration desc
@@ -49,5 +49,26 @@ where year between 1950 and 1959
 order by year, duration desc
 -- order by director_id, duration desc
 ;
+
+
+select 
+	id,
+	title,
+	year,
+	duration,
+	director_id,
+	rank() over (
+		partition by year
+		order by duration desc
+	) rk_duration_desc_year,
+	rank() over (
+		partition by year
+		order by duration
+	) rk_duration_asc_year
+from movie
+where year between 1950 and 1959
+order by year
+;
+	
 
 
