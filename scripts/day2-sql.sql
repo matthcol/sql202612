@@ -341,10 +341,444 @@ group by p.id
 order by p.name
 ;
 
+-- les westerns de et avec Clint Eastwood
+select 
+	p.name,
+	m.title,
+	m.year,
+	h.genre
+from 
+	person p 
+	join movie m on p.id = m.director_id 
+	join have_genre h on m.id = h.movie_id
+	join play pl on pl.movie_id = m.id and pl.actor_id = p.id  -- double jointure
+where 
+	h.genre = 'Western'
+	and p.name = 'Clint Eastwood'
+order by m.year;
+
+-- les westerns de Sergio Leone et avec Clint Eastwood
+select 
+	a.name as actor_name,
+	d.name as director_name,
+	m.title,
+	m.year,
+	h.genre
+from 
+	person d
+	join movie m on d.id = m.director_id 
+	join have_genre h on m.id = h.movie_id
+	join play pl on pl.movie_id = m.id 
+	join person a on pl.actor_id = a.id
+where 
+	h.genre = 'Western'
+	and a.name = 'Clint Eastwood'
+	and d.name = 'Sergio Leone'
+order by m.year;
+
+
+create index idx_person_name on person(name);
+select * from pg_indexes where schemaname = 'public';
+
+-- sous requêtes
+select * -- uniquement les colonnes de la table movie
+from movie
+where director_id = (
+	select id
+	from person
+	where name = 'Alfred Hitchcock'
+);
+
+
+-- si plusieurs resultats possibles : IN ou NOT IN
+select * 
+from movie
+where director_id IN (
+	select id
+	from person
+	where name = 'Steve McQueen'
+);
+
+-- films dont la durée est supérieure ou égale à 0.95 * max(duree)
+select
+	title,
+	duration
+from
+	movie
+where
+	duration >= (
+		select max(duration) * 0.95
+		from movie
+	)
+order by duration desc
+;
+
+-- opérateur de comparaison dans des sous-requêtes
+--  =, <>, >, >=, <, <=    :  OK si sous requete à 1 seule résultat (agregation ou valeur unique)
+--  IN (=ANY), NOT IN (<>ALL) : meilleur si sous requete à plusieurs résultat
+
+select
+	title,
+	duration
+from
+	movie
+where
+	duration >ALL (  -- > MAX
+		select avg(duration)
+		from movie
+		group by year / 10
+	)
+;
+
+select
+	title,
+	duration
+from
+	movie
+where
+	duration >ANY (  --  > MIN
+		select avg(duration)
+		from movie
+		group by year / 10
+	)
+;
+
+-- >ANY reformulé en sous requete x 2
+select
+	title,
+	duration
+from
+	movie
+where
+	duration > ( 
+		select min(avg_duration_decade)
+		from (
+			select avg(duration) as avg_duration_decade
+			from movie
+			group by year / 10
+		)
+	)
+;
+
+-- avec des sous-requetes, dans leur carrière
+-- *1* acteurs non réalisateurs
+select
+	p.id,
+	p.name,
+	p.birthdate
+from
+	person p
+where
+	p.id in (
+		select actor_id
+		from play
+	)
+	and p.id not in (
+		select director_id
+		from movie
+    	where director_id is not null
+	)
+order by p.name asc
+;
+-- *2* réalisateurs non acteurs
+select
+	p.id,
+	p.name,
+	p.birthdate
+from
+	person p
+where
+	p.id not in (
+		select actor_id
+		from play
+	)
+	and p.id in (
+		select director_id
+		from movie
+    	where director_id is not null
+	)
+order by p.name asc
+;
+-- *3* acteurs et réalisateurs
+select
+	p.id,
+	p.name,
+	p.birthdate
+from
+	person p
+where
+	p.id in (
+		select actor_id
+		from play
+	)
+	and p.id in (
+		select director_id
+		from movie
+    	where director_id is not null
+	)
+order by p.name asc
+;
+-- *4* ni acteurs ni réalisateurs
+select
+	p.id,
+	p.name,
+	p.birthdate
+from
+	person p
+where
+	p.id not in (
+		select actor_id
+		from play
+	)
+	and p.id not in (
+		select director_id
+		from movie
+    	where director_id is not null
+	)
+order by p.name asc
+; -- 2218
+-- => ménage
+delete
+from
+	person p
+where
+	p.id not in (
+		select actor_id
+		from play
+	)
+	and p.id not in (
+		select director_id
+		from movie
+    	where director_id is not null
+	)
+; -- DELETE 2218
+
+
+-- opérateurs ensemblistes
+select * 
+from person
+where id in (
+	select actor_id from play
+	intersect
+	select director_id from movie where director_id is not null
+)
+;
+
+select * 
+from person
+where id in (
+	select actor_id from play
+	union
+	select director_id from movie where director_id is not null
+) -- tt le monde depuis le ménage
+;
+select count(*) from person;
+
+
+select * 
+from person
+where id not in (
+	select actor_id from play
+	union
+	select director_id from movie where director_id is not null
+) -- plus personne depuis le ménage
+;
+
+insert into person (name) values ('Futur Acteur ou Réalisateur');
+select * 
+from person
+where id not in (
+	select actor_id from play
+	union
+	select director_id from movie where director_id is not null
+) 
+;
+
+
+select * 
+from person
+where id in (
+	select actor_id from play
+	except
+	select director_id from movie where director_id is not null
+);
+
+select * 
+from person
+where id in (
+	select director_id from movie where director_id is not null
+	except
+	select actor_id from play
+);
+
+select 'person' as table_name, count(*) as row_count from person
+union
+select 'movie' as table_name, count(*) as row_count from movie
+union
+select 'play' as table_name, count(*) as row_count from play
+union
+select 'have_genre' as table_name, count(*) as row_count from have_genre
+;
+
+-- opérateurs ensemblistes dédoublonnent par défaut
+-- pour garder les doublons utiliser ALL
+select name from person where name like 'Steve Mc%'
+union
+select name from person where name like '% Eastwood'
+;
+
+select name from person where name like 'Steve Mc%'
+union all
+select name from person where name like '% Eastwood'
+;
+
+
+-- expression conditionnelle
+-- * COALESCE : remplacer NULL par autre chose 
+select 
+	m.title,
+	m.year,
+	coalesce(p.name, '<NA>') as director
+from 
+	movie m
+	left join person p on p.id = m.director_id
+where 
+	m.year > 2020
+;
+
+-- * ??? : remplacer une valeur par NULL (effacement)
+insert into person (name, birthdate) values ('John Doe', '01/01/9999');
+insert into person (name, birthdate) values ('Jane Doe', '01/01/9999');
+
+select 
+*	
+from person
+where name ~* 'j.* doe|spielberg|tarantino'
+;
+-- 229	"Steven Spielberg"	"1946-12-18"
+-- 233	"Quentin Tarantino"	"1963-03-27"
+-- 818582	"Max Spielberg"	
+-- 818585	"Nancy Spielberg"	
+-- 818587	"Sasha Spielberg"	
+-- 2858333	"Justin Doescher"	
+-- 3245539	"Sawyer Spielberg"	
+-- 11903875	"John Doe"	"9999-01-01"
+-- 11903876	"Jane Doe"	"9999-01-01"
+
+select 
+	id,
+	name,
+	nullif(birthdate, '9999-01-01') as birthdate
+from person
+where name ~* 'j.* doe|spielberg|tarantino'
+;
+
+-- * expression CASE
+select distinct pg from movie;
+select * from movie where title like 'Dune%'; -- id: 30825741
+update movie set pg = 'PG-13' where id = 30825741;
+select distinct pg from movie;
+
+
+select 
+	title,
+	year,
+	pg
+from movie 
+where year >= 2020
+;
+
+select 
+	title,
+	year,
+	pg,
+	case pg
+		when 'G' then 'General Audience'
+		when 'PG' then 'Parental Guidance Suggested'
+		when 'PG-13' then 'Parents Strongly Cautioned'
+		when 'R' then 'Restricted'
+		when 'NC-17' then 'Adults Only'
+		else '<not classified yet>'
+	end as pg_text
+from movie 
+where year >= 2020
+;
+
+select 
+	title,
+	year,
+	duration,
+	case
+		when duration <= 60 then 'COURT'
+		when duration <= 90 then 'MOYEN-90'
+		when duration <= 120 then 'MOYEN-120'
+		when duration <= 150 then 'LONG-150'
+		when duration <= 180 then 'LONG-180'
+		when duration > 180 then 'TRES LONG'
+		when duration is null then null
+	end as duration_classifier
+from movie
+where year = 1989
+order by duration_classifier, duration
+;
+
+-- CTE : Common Table Expression
+with person_selection as (
+	select 
+		p.id,
+		p.name,
+		p.birthdate
+	from person p
+	where 
+		p.name in (
+			'Steve McQueen',
+			'Harrison Ford',
+			'Quentin Tarantino',
+			'Clint Eastwood',
+			'Steven Spielberg',
+			'Leonardo DiCaprio'
+		)
+)
+select
+	p.id,
+	p.name,
+	p.birthdate,
+	m.id,
+	m.title,
+	m.director_id,
+	age(current_date, birthdate) as age_interval,
+	extract(year from current_date) - extract(year from birthdate) as age_fin_annee
+from
+	person_selection p
+	left join movie m on p.id = m.director_id
+order by
+	age_fin_annee desc
+;
 
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+-- TODO : HAVING MAX
 
 
 
